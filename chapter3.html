@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kiswahili Rahisi — Chapter 3: Verbs</title>
+<style>
+  :root {
+    --cream: #F7F0E3;
+    --ink: #2B2118;
+    --terracotta: #D4632F;
+    --teal: #1F6F63;
+    --teal-dark: #164F46;
+    --gold: #C99A3D;
+    --line: #E4D9C2;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--cream); color: var(--ink); font-family: 'Georgia', 'Iowan Old Style', serif; line-height: 1.5; }
+  header { background: var(--teal-dark); color: var(--cream); padding: 2.5rem 1.5rem 2rem; text-align: center; border-bottom: 6px solid var(--terracotta); }
+  header .eyebrow { font-family: 'Helvetica Neue', Arial, sans-serif; letter-spacing: 0.18em; text-transform: uppercase; font-size: 0.75rem; color: var(--gold); margin-bottom: 0.6rem; }
+  header h1 { margin: 0; font-size: 1.9rem; font-weight: 700; }
+  header p.sub { font-family: 'Helvetica Neue', Arial, sans-serif; margin-top: 0.5rem; font-size: 0.95rem; color: #DCEAE6; }
+  main { max-width: 640px; margin: 0 auto; padding: 2rem 1.5rem 4rem; }
+  .section-label { font-family: 'Helvetica Neue', Arial, sans-serif; text-transform: uppercase; letter-spacing: 0.12em; font-size: 0.78rem; color: var(--terracotta); font-weight: 700; margin: 2.4rem 0 0.9rem; }
+  .card { background: #FFFFFF; border: 1px solid var(--line); border-radius: 10px; padding: 0.9rem 1.1rem; margin-bottom: 0.7rem; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+  .card .word { flex: 1; }
+  .card .sw { font-weight: 700; font-size: 1.05rem; color: var(--ink); }
+  .card .en { font-family: 'Helvetica Neue', Arial, sans-serif; font-size: 0.85rem; color: #6B5F4E; margin-top: 0.15rem; }
+  button.play { background: var(--teal); border: none; color: white; width: 42px; height: 42px; border-radius: 50%; font-size: 1rem; cursor: pointer; flex-shrink: 0; display: flex; align-items: center; justify-content: center; transition: background 0.15s ease, transform 0.1s ease; }
+  button.play:hover { background: var(--teal-dark); }
+  button.play:active { transform: scale(0.94); }
+  button.play:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+  audio { display: none; }
+  footer { text-align: center; font-family: 'Helvetica Neue', Arial, sans-serif; font-size: 0.8rem; color: #8A7D68; padding: 2rem 1.5rem 3rem; }
+  footer a { color: var(--teal); text-decoration: none; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="eyebrow">Kiswahili Rahisi &middot; Audio Guide</div>
+  <h1>Chapter 3 — Verbs</h1>
+  <p class="sub">Tap any circle to hear the pronunciation</p>
+</header>
+
+<main>
+  <p class="section-label">Common Verbs (Infinitive Form)</p>
+
+  <div class="card"><div class="word"><div class="sw">Kulala</div><div class="en">to sleep</div></div>
+    <button class="play" onclick="document.getElementById('v1').play()" aria-label="Play Kulala">&#9658;</button>
+    <audio id="v1" src="audio/ch3-kulala.mp3"></audio></div>
+
+  <div class="card"><div class="word"><div class="sw">Kucheza</div><div class="en">to play</div></div>
+    <button class="play" onclick="document.getElementById('v2').play()" aria-label="Play Kucheza">&#9658;</button>
+    <audio id="v2" src="audio/ch3-kucheza.mp3"></audio></div>
+
+  <div class="card"><div class="word"><div class="sw">Kuandika</div><div class="en">to write</div></div>
+    <button class="play" onclick="document.getElementById('v3').play()" aria-label="Play Kuandika">&#9658;</button>
+    <audio id="v3" src="audio/ch3-kuandika.mp3"></audio></div>
+
+  <div class="card"><div class="word"><div class="sw">Kupika</div><div class="en">to cook</div></div>
+    <button class="play" onclick="document.getElementById('v4').play()" aria-label="Play Kupika">&#9658;</button>
+    <audio id="v4" src="audio/ch3-kupika.mp3"></audio></div>
+
+  <div class="card"><div class="word"><div class="sw">Kutembea</div><div class="en">to walk</div></div>
+    <button class="play" onclick="document.getElementById('v5').play()" aria-label="Play Kutembea">&#9658;</button>
+    <audio id="v5" src="audio/ch3-kutembea.mp3"></audio></div>
+
+  <p class="section-label">Monosyllabic Verbs</p>
+
+  <div class="card"><div class="word"><div class="sw">Kula</div><div class="en">to eat</div></div>
+    <button class="play" onclick="document.getElementById('m1').play()" aria-label="Play Kula">&#9658;</button>
+    <audio id="m1" src="audio/ch3-kula.mp3"></audio></div>
+
+  <div class="card"><div class="word"><div class="sw">Kunywa</div><div class="en">to drink</div></div>
+    <button class="play" onclick="document.getElementById('m2').play()" aria-label="Play Kunywa">&#9658;</button>
+    <audio id="m2" src="audio/ch3-kunywa.mp3"></audio></div>
+
+  <div class="card"><div class="word"><div class="sw">Kuja</div><div class="en">to come</div></div>
+    <button class="play" onclick="document.getElementById('m3').play()" aria-label="Play Kuja">&#9658;</button>
+    <audio id="m3" src="audio/ch3-kuja.mp3"></audio></div>
+
+  <div class="card"><div class="word"><div class="sw">Kwenda</div><div class="en">to go</div></div>
+    <button class="play" onclick="document.getElementById('m4').play()" aria-label="Play Kwenda">&#9658;</button>
+    <audio id="m4" src="audio/ch3-kwenda.mp3"></audio></div>
+
+</main>
+
+<footer>
+  Kiswahili Rahisi by Osman Lartey &middot; <a href="index.html">Back to all chapters</a>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kiswahili Rahisi — Chapter 1: Alphabet &amp; Pronunciation</title>
+<style>
+  :root {
+    --cream: #F7F0E3;
+    --ink: #2B2118;
+    --terracotta: #D4632F;
+    --teal: #1F6F63;
+    --teal-dark: #164F46;
+    --gold: #C99A3D;
+    --line: #E4D9C2;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--cream); color: var(--ink); font-family: 'Georgia', 'Iowan Old Style', serif; line-height: 1.5; }
+  header { background: var(--teal-dark); color: var(--cream); padding: 2.5rem 1.5rem 2rem; text-align: center; border-bottom: 6px solid var(--terracotta); }
+  header .eyebrow { font-family: 'Helvetica Neue', Arial, sans-serif; letter-spacing: 0.18em; text-transform: uppercase; font-size: 0.75rem; color: var(--gold); margin-bottom: 0.6rem; }
+  header h1 { margin: 0; font-size: 1.9rem; font-weight: 700; }
+  header p.sub { font-family: 'Helvetica Neue', Arial, sans-serif; margin-top: 0.5rem; font-size: 0.95rem; color: #DCEAE6; }
+  main { max-width: 640px; margin: 0 auto; padding: 2rem 1.5rem 4rem; }
+  .section-label { font-family: 'Helvetica Neue', Arial, sans-serif; text-transform: uppercase; letter-spacing: 0.12em; font-size: 0.78rem; color: var(--terracotta); font-weight: 700; margin: 2.4rem 0 0.9rem; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.7rem; }
+  .card { background: #FFFFFF; border: 1px solid var(--line); border-radius: 10px; padding: 0.9rem 1.1rem; margin-bottom: 0.7rem; display: flex; align-items: center; justify-content: space-between; gap: 0.8rem; }
+  .card .word { flex: 1; }
+  .card .sw { font-weight: 700; font-size: 1.05rem; color: var(--ink); }
+  .card .en { font-family: 'Helvetica Neue', Arial, sans-serif; font-size: 0.8rem; color: #6B5F4E; margin-top: 0.15rem; }
+  button.play { background: var(--teal); border: none; color: white; width: 40px; height: 40px; border-radius: 50%; font-size: 0.95rem; cursor: pointer; flex-shrink: 0; display: flex; align-items: center; justify-content: center; transition: background 0.15s ease, transform 0.1s ease; }
+  button.play:hover { background: var(--teal-dark); }
+  button.play:active { transform: scale(0.94); }
+  button.play:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+  audio { display: none; }
+  footer { text-align: center; font-family: 'Helvetica Neue', Arial, sans-serif; font-size: 0.8rem; color: #8A7D68; padding: 2rem 1.5rem 3rem; }
+  footer a { color: var(--teal); text-decoration: none; }
+  @media (max-width: 480px) { .grid { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="eyebrow">Kiswahili Rahisi &middot; Audio Guide</div>
+  <h1>Chapter 1 — Alphabet &amp; Pronunciation</h1>
+  <p class="sub">Tap any circle to hear how each letter sounds</p>
+</header>
+
+<main>
+  <p class="section-label">The Alphabet in Words</p>
+  <div class="grid">
+
+    <div class="card"><div class="word"><div class="sw">Asante</div><div class="en">thanks (A)</div></div>
+      <button class="play" onclick="document.getElementById('a1').play()" aria-label="Play Asante">&#9658;</button>
+      <audio id="a1" src="audio/ch1-asante.mp3"></audio></div>
+
+    <div class="card"><div class="word"><div class="sw">Baba</div><div class="en">father (B)</div></div>
+      <button class="play" onclick="document.getElementById('a2').play()" aria-label="Play Baba">&#9658;</button>
+      <audio id="a2" src="audio/ch1-baba.mp3"></audio></div>
+
+    <div class="card"><div class="word"><div class="sw">Chai</div><div class="en">tea (Ch)</div></div>
+      <button class="play" onclick="document.getElementById('a3').play()" aria-label="Play Chai">&#9658;</button>
+      <audio id="a3" src="audio/ch1-chai.mp3"></audio></div>
+
+    <div class="card"><div class="word"><div class="sw">Dhahabu</div><div class="en">gold (Dh)</div></div>
+      <button class="play" onclick="document.getElementById('a4').play()" aria-label="Play Dhahabu">&#9658;</button>
+      <audio id="a4" src="audio/ch1-dhahabu.mp3"></audio></div>
+
+    <div class="card"><div class="word"><div class="sw">Ghali</div><div class="en">expensive (Gh)</div></div>
+      <button class="play" onclick="document.getElementById('a5').play()" aria-label="Play Ghali">&#9658;</button>
+      <audio id="a5" src="audio/ch1-ghali.mp3"></audio></div>
+
+    <div class="card"><div class="word"><div class="sw">Ng'ombe</div><div class="en">cow (Ng')</div></div>
+      <button class="play" onclick="document.getElementById('a6').play()" aria-label="Play Ng'ombe">&#9658;</button>
+      <audio id="a6" src="audio/ch1-ngombe.mp3"></audio></div>
+
+    <div class="card"><div class="word"><div class="sw">Shati</div><div class="en">shirt (Sh)</div></div>
+      <button class="play" onclick="document.getElementById('a7').play()" aria-label="Play Shati">&#9658;</button>
+      <audio id="a7" src="audio/ch1-shati.mp3"></audio></div>
+
+    <div class="card"><div class="word"><div class="sw">Thelathini</div><div class="en">thirty (Th)</div></div>
+      <button class="play" onclick="document.getElementById('a8').play()" aria-label="Play Thelathini">&#9658;</button>
+      <audio id="a8" src="audio/ch1-thelathini.mp3"></audio></div>
+
+  </div>
+
+  <p class="section-label">Practice Words</p>
+  <div class="grid">
+
+    <div class="card"><div class="word"><div class="sw">Pasi</div><div class="en">iron</div></div>
+      <button class="play" onclick="document.getElementById('b1').play()" aria-label="Play Pasi">&#9658;</button>
+      <audio id="b1" src="audio/ch1-pasi.mp3"></audio></div>
+
+    <div class="card"><div class="word"><div class="sw">Samaki</div><div class="en">fish</div></div>
+      <button class="play" onclick="document.getElementById('b2').play()" aria-label="Play Samaki">&#9658;</button>
+      <audio id="b2" src="audio/ch1-samaki.mp3"></audio></div>
+
+    <div class="card"><div class="word"><div class="sw">Kikombe</div><div class="en">cup</div></div>
+      <button class="play" onclick="document.getElementById('b3').play()" aria-label="Play Kikombe">&#9658;</button>
+      <audio id="b3" src="audio/ch1-kikombe.mp3"></audio></div>
+
+    <div class="card"><div class="word"><div class="sw">Tafadhali</div><div class="en">please</div></div>
+      <button class="play" onclick="document.getElementById('b4').play()" aria-label="Play Tafadhali">&#9658;</button>
+      <audio id="b4" src="audio/ch1-tafadhali.mp3"></audio></div>
+
+  </div>
+</main>
+
+<footer>
+  Kiswahili Rahisi by Osman Lartey &middot; <a href="index.html">Back to all chapters</a>
+</footer>
+
+</body>
+</html>
